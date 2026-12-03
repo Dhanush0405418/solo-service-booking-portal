@@ -1,0 +1,8 @@
+
+{
+  "name": "service-booking-portal",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/booking.test.js"
+  }
+}
